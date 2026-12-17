@@ -1,14 +1,3 @@
-"""
-app.py — GUI Streamlit
-======================
-Jalankan dengan:   streamlit run app.py
-
-File ini hanya mengurus TAMPILAN. Logikanya ada di:
-  knowledge_base.py  -> membaca ontology
-  rules.py           -> daftar aturan IF-THEN
-  engine.py          -> forward chaining, filter, skor, relaksasi, critiquing
-  knowledge_graph.py -> visualisasi knowledge graph
-"""
 import pandas as pd
 import streamlit as st
 import streamlit.components.v1 as components
