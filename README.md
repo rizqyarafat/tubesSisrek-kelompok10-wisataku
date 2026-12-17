@@ -9,8 +9,7 @@ memilih destinasi wisata di Indonesia. Pengetahuan direpresentasikan dengan tiga
 | **Knowledge graph** | dibangun dari triple ontology (`knowledge_graph.py`) | Relasi antar entitas: destinasi → aktivitas, lokasi, tipe wisatawan |
 | **Rules (IF–THEN)** | `rules.py` | 33 aturan yang dijalankan dengan *forward chaining* |
 
-**Kelompok:** 10 |
-**Anggota:**
+**Kelompok:** 10 
 1. Alexandra Yohana daris Naibaho (103012330136)
 2. Axel Davin Lazar Panenggak (103012330386)
 3. Jorgha Meshal Ramadhan (103012300113)
