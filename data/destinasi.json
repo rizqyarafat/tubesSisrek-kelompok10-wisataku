@@ -1,0 +1,3707 @@
+[
+  {
+    "id": "pantai_kuta_bali",
+    "nama": "Pantai Kuta",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Bali",
+    "pulau": "Bali",
+    "aktivitas": [
+      "surfing",
+      "berenang",
+      "sunset",
+      "kuliner",
+      "belanja"
+    ],
+    "biaya_per_hari": 600000,
+    "durasi_min": 2,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Pantai paling populer di Bali, ombaknya ramah untuk belajar surfing dan sunset-nya terkenal."
+  },
+  {
+    "id": "ubud",
+    "nama": "Ubud",
+    "kelas": [
+      "DesaAdat"
+    ],
+    "provinsi": "Bali",
+    "pulau": "Bali",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "pertunjukan_budaya",
+      "kuliner",
+      "spa_relaksasi",
+      "trekking",
+      "fotografi"
+    ],
+    "biaya_per_hari": 650000,
+    "durasi_min": 2,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Pusat seni dan budaya Bali dengan sawah terasering, pura, galeri seni, dan tari tradisional."
+  },
+  {
+    "id": "nusa_penida",
+    "nama": "Nusa Penida",
+    "kelas": [
+      "Pantai",
+      "TamanLaut"
+    ],
+    "provinsi": "Bali",
+    "pulau": "Bali",
+    "aktivitas": [
+      "snorkeling",
+      "diving",
+      "island_hopping",
+      "fotografi"
+    ],
+    "biaya_per_hari": 700000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "solo"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sedang",
+    "deskripsi": "Pulau di tenggara Bali dengan tebing ikonik Kelingking dan spot snorkeling bersama pari manta."
+  },
+  {
+    "id": "gunung_bromo",
+    "nama": "Gunung Bromo",
+    "kelas": [
+      "Gunung"
+    ],
+    "provinsi": "Jawa Timur",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "sunrise",
+      "jeep_tour",
+      "trekking",
+      "fotografi"
+    ],
+    "biaya_per_hari": 450000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sedang",
+    "deskripsi": "Gunung api aktif di tengah lautan pasir; sunrise dari Penanjakan adalah daya tarik utamanya."
+  },
+  {
+    "id": "kawah_ijen",
+    "nama": "Kawah Ijen",
+    "kelas": [
+      "Gunung"
+    ],
+    "provinsi": "Jawa Timur",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "pendakian",
+      "sunrise",
+      "fotografi"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "teman"
+    ],
+    "tingkat_fisik": "berat",
+    "akses": "sedang",
+    "deskripsi": "Kawah dengan fenomena api biru dan danau asam berwarna toska; pendakian dimulai dini hari."
+  },
+  {
+    "id": "candi_borobudur",
+    "nama": "Candi Borobudur",
+    "kelas": [
+      "Candi"
+    ],
+    "provinsi": "Jawa Tengah",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "wisata_sejarah",
+      "sunrise",
+      "fotografi"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Candi Buddha terbesar di dunia dan Situs Warisan Dunia UNESCO di Magelang."
+  },
+  {
+    "id": "candi_prambanan",
+    "nama": "Candi Prambanan",
+    "kelas": [
+      "Candi"
+    ],
+    "provinsi": "DI Yogyakarta",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "wisata_sejarah",
+      "pertunjukan_budaya",
+      "fotografi"
+    ],
+    "biaya_per_hari": 350000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kompleks candi Hindu terbesar di Indonesia, dengan pertunjukan Sendratari Ramayana di malam hari."
+  },
+  {
+    "id": "malioboro",
+    "nama": "Malioboro Yogyakarta",
+    "kelas": [
+      "DestinasiKota"
+    ],
+    "provinsi": "DI Yogyakarta",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "kuliner",
+      "belanja",
+      "wisata_sejarah"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 1,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Jalan legendaris di jantung Yogyakarta untuk berburu batik, kuliner angkringan, dan suasana kota."
+  },
+  {
+    "id": "raja_ampat",
+    "nama": "Raja Ampat",
+    "kelas": [
+      "TamanLaut"
+    ],
+    "provinsi": "Papua Barat Daya",
+    "pulau": "Papua",
+    "aktivitas": [
+      "diving",
+      "snorkeling",
+      "island_hopping",
+      "fotografi"
+    ],
+    "biaya_per_hari": 2500000,
+    "durasi_min": 4,
+    "durasi_max": 7,
+    "bulan_terbaik": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "solo"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Kawasan dengan keanekaragaman hayati laut tertinggi di dunia; surga para penyelam."
+  },
+  {
+    "id": "labuan_bajo",
+    "nama": "Labuan Bajo & TN Komodo",
+    "kelas": [
+      "TamanNasional",
+      "TamanLaut"
+    ],
+    "provinsi": "Nusa Tenggara Timur",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "melihat_satwa",
+      "trekking",
+      "snorkeling",
+      "diving",
+      "island_hopping",
+      "sunset"
+    ],
+    "biaya_per_hari": 1500000,
+    "durasi_min": 3,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "solo",
+      "keluarga"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sedang",
+    "deskripsi": "Gerbang menuju habitat komodo, Pulau Padar, dan Pink Beach; biasanya dijelajahi dengan kapal (sailing trip)."
+  },
+  {
+    "id": "danau_toba",
+    "nama": "Danau Toba & Samosir",
+    "kelas": [
+      "Danau",
+      "DesaAdat"
+    ],
+    "provinsi": "Sumatera Utara",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "berenang",
+      "bersepeda",
+      "fotografi",
+      "kuliner"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 2,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Danau vulkanik terbesar di dunia dengan Pulau Samosir sebagai pusat budaya Batak Toba."
+  },
+  {
+    "id": "bukittinggi",
+    "nama": "Bukittinggi & Ngarai Sianok",
+    "kelas": [
+      "KawasanSejarah",
+      "DataranTinggi"
+    ],
+    "provinsi": "Sumatera Barat",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "kuliner",
+      "wisata_sejarah",
+      "trekking",
+      "fotografi"
+    ],
+    "biaya_per_hari": 350000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Kota sejuk dengan Jam Gadang, Lubang Jepang, lembah Ngarai Sianok, dan kuliner Minang."
+  },
+  {
+    "id": "belitung",
+    "nama": "Belitung",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Kepulauan Bangka Belitung",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "island_hopping",
+      "snorkeling",
+      "berenang",
+      "fotografi"
+    ],
+    "biaya_per_hari": 600000,
+    "durasi_min": 2,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Pantai berpasir putih dengan batu granit raksasa, terkenal sejak film Laskar Pelangi."
+  },
+  {
+    "id": "karimunjawa",
+    "nama": "Karimunjawa",
+    "kelas": [
+      "Pantai",
+      "TamanLaut"
+    ],
+    "provinsi": "Jawa Tengah",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "snorkeling",
+      "island_hopping",
+      "berenang",
+      "sunset"
+    ],
+    "biaya_per_hari": 500000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "solo"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Taman nasional laut di utara Jepara; perlu kapal sehingga jadwal bergantung cuaca."
+  },
+  {
+    "id": "kepulauan_seribu",
+    "nama": "Kepulauan Seribu",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "DKI Jakarta",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "snorkeling",
+      "bersepeda",
+      "berenang",
+      "sunset"
+    ],
+    "biaya_per_hari": 350000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Gugusan pulau dekat Jakarta (Pramuka, Tidung, Harapan), cocok untuk liburan akhir pekan."
+  },
+  {
+    "id": "bandung_lembang",
+    "nama": "Bandung & Lembang",
+    "kelas": [
+      "DestinasiKota",
+      "DataranTinggi"
+    ],
+    "provinsi": "Jawa Barat",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "kuliner",
+      "belanja",
+      "fotografi",
+      "spa_relaksasi"
+    ],
+    "biaya_per_hari": 450000,
+    "durasi_min": 1,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kota kuliner dan factory outlet, dengan udara sejuk Lembang serta Kawah Putih di Ciwidey."
+  },
+  {
+    "id": "dieng",
+    "nama": "Dataran Tinggi Dieng",
+    "kelas": [
+      "DataranTinggi",
+      "Candi"
+    ],
+    "provinsi": "Jawa Tengah",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "sunrise",
+      "trekking",
+      "wisata_sejarah",
+      "fotografi"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sedang",
+    "deskripsi": "Dataran tinggi berkabut dengan Candi Arjuna, Telaga Warna, dan sunrise Bukit Sikunir."
+  },
+  {
+    "id": "gunung_rinjani",
+    "nama": "Gunung Rinjani",
+    "kelas": [
+      "Gunung"
+    ],
+    "provinsi": "Nusa Tenggara Barat",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "pendakian",
+      "camping",
+      "sunrise",
+      "fotografi"
+    ],
+    "biaya_per_hari": 900000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "teman"
+    ],
+    "tingkat_fisik": "berat",
+    "akses": "sulit",
+    "deskripsi": "Gunung tertinggi kedua di Indonesia dengan Danau Segara Anak; jalur pendakian ditutup saat puncak musim hujan."
+  },
+  {
+    "id": "gili_trawangan",
+    "nama": "Gili Trawangan",
+    "kelas": [
+      "Pantai",
+      "TamanLaut"
+    ],
+    "provinsi": "Nusa Tenggara Barat",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "snorkeling",
+      "diving",
+      "bersepeda",
+      "sunset",
+      "kuliner"
+    ],
+    "biaya_per_hari": 700000,
+    "durasi_min": 2,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "solo"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Pulau kecil bebas kendaraan bermotor; snorkeling bersama penyu dan bersepeda keliling pulau."
+  },
+  {
+    "id": "mandalika",
+    "nama": "Mandalika (Kuta Lombok)",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Nusa Tenggara Barat",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "surfing",
+      "berenang",
+      "sunset",
+      "fotografi"
+    ],
+    "biaya_per_hari": 600000,
+    "durasi_min": 2,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "keluarga",
+      "teman",
+      "solo"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Kawasan pantai di selatan Lombok dengan Pantai Tanjung Aan dan Bukit Merese."
+  },
+  {
+    "id": "tana_toraja",
+    "nama": "Tana Toraja",
+    "kelas": [
+      "DesaAdat"
+    ],
+    "provinsi": "Sulawesi Selatan",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "pertunjukan_budaya",
+      "wisata_sejarah",
+      "trekking"
+    ],
+    "biaya_per_hari": 550000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Dataran tinggi dengan rumah adat Tongkonan dan tradisi pemakaman Rambu Solo yang unik."
+  },
+  {
+    "id": "bunaken",
+    "nama": "Taman Laut Bunaken",
+    "kelas": [
+      "TamanLaut"
+    ],
+    "provinsi": "Sulawesi Utara",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "diving",
+      "snorkeling",
+      "berenang"
+    ],
+    "biaya_per_hari": 750000,
+    "durasi_min": 2,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "solo",
+      "keluarga"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Taman laut dekat Manado dengan dinding karang (wall diving) yang bisa dinikmati hampir sepanjang tahun."
+  },
+  {
+    "id": "wakatobi",
+    "nama": "Wakatobi",
+    "kelas": [
+      "TamanLaut"
+    ],
+    "provinsi": "Sulawesi Tenggara",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "diving",
+      "snorkeling",
+      "wisata_desa_adat"
+    ],
+    "biaya_per_hari": 1800000,
+    "durasi_min": 4,
+    "durasi_max": 7,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "solo"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Taman nasional laut dengan terumbu karang yang sangat terjaga dan kampung Suku Bajo di atas air."
+  },
+  {
+    "id": "derawan",
+    "nama": "Kepulauan Derawan",
+    "kelas": [
+      "TamanLaut",
+      "Pantai"
+    ],
+    "provinsi": "Kalimantan Timur",
+    "pulau": "Kalimantan",
+    "aktivitas": [
+      "snorkeling",
+      "diving",
+      "island_hopping",
+      "melihat_satwa"
+    ],
+    "biaya_per_hari": 900000,
+    "durasi_min": 3,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "keluarga"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Gugusan pulau dengan penyu hijau dan Danau Kakaban yang berisi ubur-ubur tidak menyengat."
+  },
+  {
+    "id": "tanjung_puting",
+    "nama": "Taman Nasional Tanjung Puting",
+    "kelas": [
+      "TamanNasional"
+    ],
+    "provinsi": "Kalimantan Tengah",
+    "pulau": "Kalimantan",
+    "aktivitas": [
+      "melihat_satwa",
+      "trekking",
+      "fotografi"
+    ],
+    "biaya_per_hari": 1300000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "solo",
+      "keluarga"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Menyusuri sungai dengan kapal klotok untuk melihat orangutan di habitat aslinya."
+  },
+  {
+    "id": "kota_tua_jakarta",
+    "nama": "Kota Tua Jakarta",
+    "kelas": [
+      "KawasanSejarah"
+    ],
+    "provinsi": "DKI Jakarta",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "wisata_sejarah",
+      "fotografi",
+      "kuliner"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 1,
+    "durasi_max": 1,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kawasan peninggalan Batavia dengan Museum Fatahillah, Museum Wayang, dan bangunan kolonial."
+  },
+  {
+    "id": "desa_penglipuran",
+    "nama": "Desa Penglipuran",
+    "kelas": [
+      "DesaAdat"
+    ],
+    "provinsi": "Bali",
+    "pulau": "Bali",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "fotografi",
+      "kuliner"
+    ],
+    "biaya_per_hari": 450000,
+    "durasi_min": 1,
+    "durasi_max": 1,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Desa adat di Bangli yang dikenal sebagai salah satu desa terbersih di dunia dengan tata ruang tradisional."
+  },
+  {
+    "id": "mentawai",
+    "nama": "Kepulauan Mentawai",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Sumatera Barat",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "surfing",
+      "wisata_desa_adat",
+      "berenang"
+    ],
+    "biaya_per_hari": 1600000,
+    "durasi_min": 5,
+    "durasi_max": 10,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "teman",
+      "solo"
+    ],
+    "tingkat_fisik": "berat",
+    "akses": "sulit",
+    "deskripsi": "Destinasi surfing kelas dunia dengan ombak besar, sekaligus tempat tinggal Suku Mentawai."
+  },
+  {
+    "id": "gunung_papandayan",
+    "nama": "Gunung Papandayan",
+    "kelas": [
+      "Gunung"
+    ],
+    "provinsi": "Jawa Barat",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "pendakian",
+      "camping",
+      "sunrise",
+      "fotografi"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "teman",
+      "pasangan"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "mudah",
+    "deskripsi": "Gunung di Garut yang ramah pendaki pemula, dengan hutan mati dan padang edelweis Tegal Alun."
+  },
+  {
+    "id": "pulau_weh",
+    "nama": "Pulau Weh (Sabang)",
+    "kelas": [
+      "Pantai",
+      "TamanLaut"
+    ],
+    "provinsi": "Aceh",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "diving",
+      "snorkeling",
+      "berenang",
+      "wisata_sejarah"
+    ],
+    "biaya_per_hari": 600000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "solo",
+      "keluarga"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Pulau paling barat Indonesia dengan Tugu Kilometer Nol dan spot snorkeling Pulau Rubiah."
+  },
+  {
+    "id": "kota_lama_semarang",
+    "nama": "Kota Lama Semarang",
+    "kelas": [
+      "KawasanSejarah"
+    ],
+    "provinsi": "Jawa Tengah",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "wisata_sejarah",
+      "kuliner",
+      "fotografi"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kawasan kolonial dengan Gereja Blenduk dan Lawang Sewu, serta kuliner lumpia dan tahu gimbal."
+  },
+  {
+    "id": "way_kambas",
+    "nama": "Taman Nasional Way Kambas",
+    "kelas": [
+      "TamanNasional"
+    ],
+    "provinsi": "Lampung",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "melihat_satwa",
+      "fotografi"
+    ],
+    "biaya_per_hari": 350000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "keluarga",
+      "pasangan",
+      "teman",
+      "solo"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Pusat konservasi gajah Sumatera dan suaka badak Sumatera."
+  },
+  {
+    "id": "danau_kelimutu",
+    "nama": "Danau Kelimutu",
+    "kelas": [
+      "Danau",
+      "Gunung"
+    ],
+    "provinsi": "Nusa Tenggara Timur",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "sunrise",
+      "trekking",
+      "fotografi"
+    ],
+    "biaya_per_hari": 550000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman",
+      "keluarga"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Tiga danau kawah di puncak gunung yang warnanya bisa berubah-ubah, di Ende, Flores."
+  },
+  {
+    "id": "sumba",
+    "nama": "Pulau Sumba",
+    "kelas": [
+      "Pantai",
+      "DesaAdat"
+    ],
+    "provinsi": "Nusa Tenggara Timur",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "berenang",
+      "fotografi",
+      "sunset",
+      "pertunjukan_budaya"
+    ],
+    "biaya_per_hari": 950000,
+    "durasi_min": 3,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman",
+      "solo"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Savana luas, Laguna Weekuri, dan kampung adat beratap menara; festival Pasola digelar sekitar Februari-Maret."
+  },
+  {
+    "id": "pangandaran",
+    "nama": "Pantai Pangandaran",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Jawa Barat",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "berenang",
+      "surfing",
+      "sunset",
+      "kuliner",
+      "melihat_satwa"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Pantai keluarga di selatan Jawa Barat dengan cagar alam berisi rusa dan monyet, serta Green Canyon di dekatnya."
+  },
+  {
+    "id": "ujung_kulon",
+    "nama": "Taman Nasional Ujung Kulon",
+    "kelas": [
+      "TamanNasional"
+    ],
+    "provinsi": "Banten",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "melihat_satwa",
+      "trekking",
+      "snorkeling",
+      "camping"
+    ],
+    "biaya_per_hari": 900000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Habitat terakhir badak Jawa; dijelajahi dengan kapal, trekking hutan, dan snorkeling di Pulau Peucang."
+  },
+  {
+    "id": "gunung_semeru",
+    "nama": "Gunung Semeru",
+    "kelas": [
+      "Gunung"
+    ],
+    "provinsi": "Jawa Timur",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "pendakian",
+      "camping",
+      "sunrise",
+      "fotografi"
+    ],
+    "biaya_per_hari": 500000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "teman"
+    ],
+    "tingkat_fisik": "berat",
+    "akses": "sedang",
+    "deskripsi": "Gunung tertinggi di Pulau Jawa dengan Danau Ranu Kumbolo; jalur pendakian dibuka-tutup sesuai aktivitas vulkanik."
+  },
+  {
+    "id": "malang_batu",
+    "nama": "Malang & Kota Batu",
+    "kelas": [
+      "DestinasiKota",
+      "DataranTinggi"
+    ],
+    "provinsi": "Jawa Timur",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "kuliner",
+      "belanja",
+      "fotografi",
+      "wisata_sejarah"
+    ],
+    "biaya_per_hari": 450000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kota sejuk dengan taman rekreasi keluarga, kebun apel, dan bangunan kolonial di Kota Malang."
+  },
+  {
+    "id": "pantai_gunungkidul",
+    "nama": "Pantai-Pantai Gunungkidul",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "DI Yogyakarta",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "berenang",
+      "sunset",
+      "fotografi",
+      "kuliner"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Deretan pantai pasir putih seperti Indrayanti dan Timang, cocok sebagai perjalanan singkat dari Yogyakarta."
+  },
+  {
+    "id": "baluran",
+    "nama": "Taman Nasional Baluran",
+    "kelas": [
+      "TamanNasional"
+    ],
+    "provinsi": "Jawa Timur",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "melihat_satwa",
+      "fotografi",
+      "snorkeling",
+      "berenang"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Dijuluki 'Africa van Java' karena savana luasnya dihuni banteng, rusa, dan merak; ada Pantai Bama untuk snorkeling."
+  },
+  {
+    "id": "solo_surakarta",
+    "nama": "Kota Solo (Surakarta)",
+    "kelas": [
+      "KawasanSejarah",
+      "DestinasiKota"
+    ],
+    "provinsi": "Jawa Tengah",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "wisata_sejarah",
+      "kuliner",
+      "belanja",
+      "pertunjukan_budaya"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kota keraton dengan Pasar Klewer untuk batik, kuliner malam, dan pertunjukan budaya Jawa."
+  },
+  {
+    "id": "kampung_naga",
+    "nama": "Kampung Naga",
+    "kelas": [
+      "DesaAdat"
+    ],
+    "provinsi": "Jawa Barat",
+    "pulau": "Jawa",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "fotografi",
+      "trekking"
+    ],
+    "biaya_per_hari": 250000,
+    "durasi_min": 1,
+    "durasi_max": 1,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Kampung adat Sunda di Tasikmalaya yang masih memegang tradisi leluhur, dicapai lewat ratusan anak tangga."
+  },
+  {
+    "id": "uluwatu",
+    "nama": "Uluwatu",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Bali",
+    "pulau": "Bali",
+    "aktivitas": [
+      "surfing",
+      "sunset",
+      "pertunjukan_budaya",
+      "fotografi"
+    ],
+    "biaya_per_hari": 700000,
+    "durasi_min": 1,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Pura di atas tebing dengan tari Kecak saat matahari terbenam, serta pantai surfing kelas dunia."
+  },
+  {
+    "id": "sanur",
+    "nama": "Pantai Sanur",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Bali",
+    "pulau": "Bali",
+    "aktivitas": [
+      "sunrise",
+      "berenang",
+      "bersepeda",
+      "kuliner",
+      "spa_relaksasi"
+    ],
+    "biaya_per_hari": 550000,
+    "durasi_min": 2,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Pantai berombak tenang dengan jalur sepeda di tepi laut; ideal untuk keluarga dan melihat sunrise."
+  },
+  {
+    "id": "gunung_batur",
+    "nama": "Gunung Batur",
+    "kelas": [
+      "Gunung"
+    ],
+    "provinsi": "Bali",
+    "pulau": "Bali",
+    "aktivitas": [
+      "pendakian",
+      "sunrise",
+      "fotografi",
+      "spa_relaksasi"
+    ],
+    "biaya_per_hari": 500000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "mudah",
+    "deskripsi": "Pendakian dini hari sekitar dua jam untuk sunrise di atas kaldera, lalu berendam di pemandian air panas."
+  },
+  {
+    "id": "bedugul",
+    "nama": "Bedugul & Danau Beratan",
+    "kelas": [
+      "Danau",
+      "DataranTinggi"
+    ],
+    "provinsi": "Bali",
+    "pulau": "Bali",
+    "aktivitas": [
+      "fotografi",
+      "kuliner",
+      "wisata_sejarah"
+    ],
+    "biaya_per_hari": 450000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Dataran tinggi sejuk dengan Pura Ulun Danu Beratan yang seolah mengapung di danau."
+  },
+  {
+    "id": "bali_barat_menjangan",
+    "nama": "TN Bali Barat & Pulau Menjangan",
+    "kelas": [
+      "TamanNasional",
+      "TamanLaut"
+    ],
+    "provinsi": "Bali",
+    "pulau": "Bali",
+    "aktivitas": [
+      "snorkeling",
+      "diving",
+      "melihat_satwa",
+      "trekking"
+    ],
+    "biaya_per_hari": 700000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Taman nasional di ujung barat Bali, rumah jalak Bali, dengan dinding karang Pulau Menjangan untuk penyelam."
+  },
+  {
+    "id": "amed_tulamben",
+    "nama": "Amed & Tulamben",
+    "kelas": [
+      "TamanLaut",
+      "Pantai"
+    ],
+    "provinsi": "Bali",
+    "pulau": "Bali",
+    "aktivitas": [
+      "diving",
+      "snorkeling",
+      "sunrise"
+    ],
+    "biaya_per_hari": 550000,
+    "durasi_min": 2,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Desa nelayan di timur Bali dengan bangkai kapal USAT Liberty yang bisa diselami langsung dari pantai."
+  },
+  {
+    "id": "bukit_lawang",
+    "nama": "Bukit Lawang",
+    "kelas": [
+      "TamanNasional"
+    ],
+    "provinsi": "Sumatera Utara",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "melihat_satwa",
+      "trekking",
+      "berenang"
+    ],
+    "biaya_per_hari": 500000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sedang",
+    "deskripsi": "Gerbang Taman Nasional Gunung Leuser untuk trekking hutan dan melihat orangutan Sumatera."
+  },
+  {
+    "id": "berastagi",
+    "nama": "Berastagi & Gunung Sibayak",
+    "kelas": [
+      "DataranTinggi",
+      "Gunung"
+    ],
+    "provinsi": "Sumatera Utara",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "pendakian",
+      "sunrise",
+      "kuliner",
+      "spa_relaksasi"
+    ],
+    "biaya_per_hari": 350000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "mudah",
+    "deskripsi": "Kota sejuk penghasil buah dan sayur, dengan pendakian ringan Gunung Sibayak dan pemandian air panas."
+  },
+  {
+    "id": "danau_maninjau",
+    "nama": "Danau Maninjau",
+    "kelas": [
+      "Danau"
+    ],
+    "provinsi": "Sumatera Barat",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "fotografi",
+      "kuliner",
+      "bersepeda",
+      "berenang"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Danau vulkanik yang dicapai lewat jalan berkelok Kelok 44, dengan suasana kampung yang tenang."
+  },
+  {
+    "id": "gunung_kerinci",
+    "nama": "Gunung Kerinci",
+    "kelas": [
+      "Gunung",
+      "TamanNasional"
+    ],
+    "provinsi": "Jambi",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "pendakian",
+      "trekking",
+      "melihat_satwa",
+      "camping"
+    ],
+    "biaya_per_hari": 600000,
+    "durasi_min": 3,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "cocok_untuk": [
+      "solo",
+      "teman"
+    ],
+    "tingkat_fisik": "berat",
+    "akses": "sulit",
+    "deskripsi": "Gunung api tertinggi di Indonesia, di dalam Taman Nasional Kerinci Seblat yang dikelilingi kebun teh."
+  },
+  {
+    "id": "palembang",
+    "nama": "Kota Palembang",
+    "kelas": [
+      "DestinasiKota",
+      "KawasanSejarah"
+    ],
+    "provinsi": "Sumatera Selatan",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "kuliner",
+      "wisata_sejarah",
+      "belanja"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kota tertua di Indonesia dengan Jembatan Ampera, Sungai Musi, dan kuliner pempek."
+  },
+  {
+    "id": "pahawang",
+    "nama": "Pulau Pahawang",
+    "kelas": [
+      "Pantai",
+      "TamanLaut"
+    ],
+    "provinsi": "Lampung",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "snorkeling",
+      "island_hopping",
+      "berenang"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Pulau di Teluk Lampung dengan taman karang dangkal, populer untuk liburan singkat dari Jakarta."
+  },
+  {
+    "id": "banda_aceh",
+    "nama": "Banda Aceh",
+    "kelas": [
+      "KawasanSejarah",
+      "DestinasiKota"
+    ],
+    "provinsi": "Aceh",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "wisata_sejarah",
+      "kuliner",
+      "fotografi"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Kota dengan Masjid Raya Baiturrahman, Museum Tsunami Aceh, dan budaya kopi Aceh."
+  },
+  {
+    "id": "bintan",
+    "nama": "Pulau Bintan",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Kepulauan Riau",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "berenang",
+      "snorkeling",
+      "spa_relaksasi",
+      "sunset"
+    ],
+    "biaya_per_hari": 900000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Pulau resor di dekat Batam dan Singapura dengan pantai pasir putih di Lagoi dan Trikora."
+  },
+  {
+    "id": "lembah_harau",
+    "nama": "Lembah Harau",
+    "kelas": [
+      "DataranTinggi"
+    ],
+    "provinsi": "Sumatera Barat",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "trekking",
+      "fotografi",
+      "berenang",
+      "camping"
+    ],
+    "biaya_per_hari": 300000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Lembah bertebing granit tinggi dengan air terjun dan sawah, di dekat Payakumbuh."
+  },
+  {
+    "id": "nias",
+    "nama": "Pulau Nias",
+    "kelas": [
+      "Pantai",
+      "DesaAdat"
+    ],
+    "provinsi": "Sumatera Utara",
+    "pulau": "Sumatera",
+    "aktivitas": [
+      "surfing",
+      "wisata_desa_adat",
+      "pertunjukan_budaya"
+    ],
+    "biaya_per_hari": 800000,
+    "durasi_min": 4,
+    "durasi_max": 6,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Ombak Sorake yang terkenal di kalangan peselancar dan tradisi lompat batu di desa adat Bawomataluo."
+  },
+  {
+    "id": "gili_meno_air",
+    "nama": "Gili Meno & Gili Air",
+    "kelas": [
+      "Pantai",
+      "TamanLaut"
+    ],
+    "provinsi": "Nusa Tenggara Barat",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "snorkeling",
+      "bersepeda",
+      "sunset",
+      "berenang"
+    ],
+    "biaya_per_hari": 600000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Dua pulau kecil yang lebih tenang dibanding Gili Trawangan; cocok untuk snorkeling bersama penyu."
+  },
+  {
+    "id": "desa_sade",
+    "nama": "Desa Sade",
+    "kelas": [
+      "DesaAdat"
+    ],
+    "provinsi": "Nusa Tenggara Barat",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "belanja",
+      "fotografi"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 1,
+    "durasi_max": 1,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Desa adat Suku Sasak dengan rumah beratap alang-alang dan kerajinan tenun ikat."
+  },
+  {
+    "id": "pulau_moyo",
+    "nama": "Pulau Moyo",
+    "kelas": [
+      "Pantai",
+      "TamanLaut"
+    ],
+    "provinsi": "Nusa Tenggara Barat",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "snorkeling",
+      "diving",
+      "trekking",
+      "berenang"
+    ],
+    "biaya_per_hari": 1200000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Pulau konservasi di utara Sumbawa dengan air terjun Mata Jitu dan terumbu karang yang terjaga."
+  },
+  {
+    "id": "lakey",
+    "nama": "Pantai Lakey",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Nusa Tenggara Barat",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "surfing",
+      "sunset"
+    ],
+    "biaya_per_hari": 500000,
+    "durasi_min": 3,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "cocok_untuk": [
+      "solo",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Spot surfing di Dompu, Sumbawa, dengan ombak konsisten untuk peselancar berpengalaman."
+  },
+  {
+    "id": "wae_rebo",
+    "nama": "Desa Wae Rebo",
+    "kelas": [
+      "DesaAdat"
+    ],
+    "provinsi": "Nusa Tenggara Timur",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "trekking",
+      "fotografi"
+    ],
+    "biaya_per_hari": 700000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Desa di pegunungan Flores dengan rumah kerucut Mbaru Niang, dicapai lewat trekking sekitar tiga jam."
+  },
+  {
+    "id": "bajawa_bena",
+    "nama": "Bajawa & Kampung Bena",
+    "kelas": [
+      "DesaAdat"
+    ],
+    "provinsi": "Nusa Tenggara Timur",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "fotografi",
+      "trekking"
+    ],
+    "biaya_per_hari": 500000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Kampung megalitik di kaki Gunung Inerie dengan susunan rumah adat dan batu-batu leluhur."
+  },
+  {
+    "id": "alor",
+    "nama": "Kepulauan Alor",
+    "kelas": [
+      "TamanLaut"
+    ],
+    "provinsi": "Nusa Tenggara Timur",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "diving",
+      "snorkeling",
+      "wisata_desa_adat"
+    ],
+    "biaya_per_hari": 1000000,
+    "durasi_min": 4,
+    "durasi_max": 6,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Perairan berarus dengan karang yang sangat sehat, serta kampung adat Takpala."
+  },
+  {
+    "id": "pulau_rote",
+    "nama": "Pulau Rote",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Nusa Tenggara Timur",
+    "pulau": "Nusa Tenggara",
+    "aktivitas": [
+      "surfing",
+      "berenang",
+      "sunset",
+      "fotografi"
+    ],
+    "biaya_per_hari": 700000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Pulau paling selatan Indonesia dengan ombak Nemberala dan budaya topi ti'i langga."
+  },
+  {
+    "id": "makassar",
+    "nama": "Makassar & Pantai Losari",
+    "kelas": [
+      "DestinasiKota",
+      "KawasanSejarah"
+    ],
+    "provinsi": "Sulawesi Selatan",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "kuliner",
+      "sunset",
+      "wisata_sejarah",
+      "belanja"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kota pelabuhan dengan Benteng Rotterdam, sunset Pantai Losari, dan kuliner coto serta konro."
+  },
+  {
+    "id": "rammang_rammang",
+    "nama": "Rammang-Rammang & Bantimurung",
+    "kelas": [
+      "TamanNasional"
+    ],
+    "provinsi": "Sulawesi Selatan",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "fotografi",
+      "trekking",
+      "melihat_satwa"
+    ],
+    "biaya_per_hari": 350000,
+    "durasi_min": 1,
+    "durasi_max": 1,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kawasan karst terbesar kedua di dunia, disusuri dengan perahu, serta air terjun dan kupu-kupu Bantimurung."
+  },
+  {
+    "id": "tanjung_bira",
+    "nama": "Tanjung Bira",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Sulawesi Selatan",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "snorkeling",
+      "diving",
+      "berenang",
+      "sunset"
+    ],
+    "biaya_per_hari": 500000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Pantai pasir putih halus di Bulukumba, juga dikenal sebagai tempat pembuatan kapal pinisi."
+  },
+  {
+    "id": "togean",
+    "nama": "Kepulauan Togean",
+    "kelas": [
+      "TamanLaut"
+    ],
+    "provinsi": "Sulawesi Tengah",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "snorkeling",
+      "diving",
+      "island_hopping",
+      "berenang"
+    ],
+    "biaya_per_hari": 900000,
+    "durasi_min": 4,
+    "durasi_max": 6,
+    "bulan_terbaik": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Gugusan pulau terpencil di Teluk Tomini dengan danau ubur-ubur dan kampung Suku Bajo."
+  },
+  {
+    "id": "lore_lindu",
+    "nama": "TN Lore Lindu & Lembah Bada",
+    "kelas": [
+      "TamanNasional",
+      "KawasanSejarah"
+    ],
+    "provinsi": "Sulawesi Tengah",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "melihat_satwa",
+      "trekking",
+      "wisata_sejarah"
+    ],
+    "biaya_per_hari": 600000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Hutan dengan burung endemik Sulawesi dan patung megalitik misterius di Lembah Bada."
+  },
+  {
+    "id": "tangkoko",
+    "nama": "Cagar Alam Tangkoko",
+    "kelas": [
+      "TamanNasional"
+    ],
+    "provinsi": "Sulawesi Utara",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "melihat_satwa",
+      "trekking",
+      "fotografi"
+    ],
+    "biaya_per_hari": 600000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sedang",
+    "deskripsi": "Hutan di Bitung untuk melihat tarsius, monyet hitam yaki, dan burung rangkong."
+  },
+  {
+    "id": "tomohon_tondano",
+    "nama": "Tomohon & Danau Tondano",
+    "kelas": [
+      "Danau",
+      "DataranTinggi"
+    ],
+    "provinsi": "Sulawesi Utara",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "kuliner",
+      "fotografi",
+      "sunrise",
+      "pendakian"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kota bunga di pegunungan Minahasa dengan Danau Linow, Danau Tondano, dan pendakian ringan Gunung Mahawu."
+  },
+  {
+    "id": "takabonerate",
+    "nama": "Selayar & Takabonerate",
+    "kelas": [
+      "TamanLaut"
+    ],
+    "provinsi": "Sulawesi Selatan",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "diving",
+      "snorkeling",
+      "island_hopping"
+    ],
+    "biaya_per_hari": 1000000,
+    "durasi_min": 3,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Atol terbesar ketiga di dunia dengan ratusan jenis karang di selatan Pulau Selayar."
+  },
+  {
+    "id": "likupang",
+    "nama": "Likupang",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Sulawesi Utara",
+    "pulau": "Sulawesi",
+    "aktivitas": [
+      "snorkeling",
+      "berenang",
+      "island_hopping",
+      "sunset"
+    ],
+    "biaya_per_hari": 600000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Kawasan pantai di Minahasa Utara dengan Pulau Lihaga dan Pantai Pulisan yang berpasir putih."
+  },
+  {
+    "id": "maratua",
+    "nama": "Pulau Maratua",
+    "kelas": [
+      "TamanLaut",
+      "Pantai"
+    ],
+    "provinsi": "Kalimantan Timur",
+    "pulau": "Kalimantan",
+    "aktivitas": [
+      "diving",
+      "snorkeling",
+      "melihat_satwa"
+    ],
+    "biaya_per_hari": 1500000,
+    "durasi_min": 3,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Atol terluar di Kepulauan Derawan dengan penyu, pari manta, dan resor di atas air."
+  },
+  {
+    "id": "danau_sentarum",
+    "nama": "Danau Sentarum",
+    "kelas": [
+      "Danau",
+      "TamanNasional"
+    ],
+    "provinsi": "Kalimantan Barat",
+    "pulau": "Kalimantan",
+    "aktivitas": [
+      "melihat_satwa",
+      "fotografi",
+      "wisata_desa_adat"
+    ],
+    "biaya_per_hari": 900000,
+    "durasi_min": 4,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "cocok_untuk": [
+      "solo",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Danau musiman di hulu Kapuas yang airnya surut saat kemarau, dengan rumah panjang Suku Dayak Iban."
+  },
+  {
+    "id": "banjarmasin",
+    "nama": "Banjarmasin & Pasar Terapung",
+    "kelas": [
+      "DestinasiKota"
+    ],
+    "provinsi": "Kalimantan Selatan",
+    "pulau": "Kalimantan",
+    "aktivitas": [
+      "kuliner",
+      "belanja",
+      "sunrise",
+      "fotografi"
+    ],
+    "biaya_per_hari": 350000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kota seribu sungai dengan pasar terapung Lok Baintan yang ramai sejak subuh."
+  },
+  {
+    "id": "loksado",
+    "nama": "Loksado & Pegunungan Meratus",
+    "kelas": [
+      "DataranTinggi",
+      "DesaAdat"
+    ],
+    "provinsi": "Kalimantan Selatan",
+    "pulau": "Kalimantan",
+    "aktivitas": [
+      "trekking",
+      "wisata_desa_adat",
+      "berenang"
+    ],
+    "biaya_per_hari": 450000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Kampung Dayak Meratus di pegunungan, terkenal dengan bamboo rafting menyusuri Sungai Amandit."
+  },
+  {
+    "id": "samarinda_pampang",
+    "nama": "Samarinda & Desa Pampang",
+    "kelas": [
+      "DestinasiKota",
+      "DesaAdat"
+    ],
+    "provinsi": "Kalimantan Timur",
+    "pulau": "Kalimantan",
+    "aktivitas": [
+      "pertunjukan_budaya",
+      "wisata_desa_adat",
+      "kuliner"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kota di tepi Sungai Mahakam dengan desa budaya Dayak Kenyah yang rutin menggelar tarian adat."
+  },
+  {
+    "id": "singkawang",
+    "nama": "Singkawang",
+    "kelas": [
+      "DestinasiKota",
+      "KawasanSejarah"
+    ],
+    "provinsi": "Kalimantan Barat",
+    "pulau": "Kalimantan",
+    "aktivitas": [
+      "kuliner",
+      "wisata_sejarah",
+      "pertunjukan_budaya",
+      "fotografi"
+    ],
+    "biaya_per_hari": 350000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Kota seribu kelenteng yang meriah saat perayaan Cap Go Meh, dengan kuliner khas Tionghoa-Melayu."
+  },
+  {
+    "id": "tn_kutai",
+    "nama": "Taman Nasional Kutai",
+    "kelas": [
+      "TamanNasional"
+    ],
+    "provinsi": "Kalimantan Timur",
+    "pulau": "Kalimantan",
+    "aktivitas": [
+      "melihat_satwa",
+      "trekking"
+    ],
+    "biaya_per_hari": 600000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sedang",
+    "deskripsi": "Hutan hujan dataran rendah di Sangatta yang menjadi habitat orangutan liar."
+  },
+  {
+    "id": "pontianak",
+    "nama": "Pontianak & Tugu Khatulistiwa",
+    "kelas": [
+      "DestinasiKota"
+    ],
+    "provinsi": "Kalimantan Barat",
+    "pulau": "Kalimantan",
+    "aktivitas": [
+      "kuliner",
+      "wisata_sejarah",
+      "fotografi"
+    ],
+    "biaya_per_hari": 350000,
+    "durasi_min": 1,
+    "durasi_max": 1,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Kota yang dilalui garis khatulistiwa, dengan Keraton Kadriah dan kuliner di tepi Sungai Kapuas."
+  },
+  {
+    "id": "lembah_baliem",
+    "nama": "Lembah Baliem",
+    "kelas": [
+      "DesaAdat",
+      "DataranTinggi"
+    ],
+    "provinsi": "Papua Pegunungan",
+    "pulau": "Papua",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "pertunjukan_budaya",
+      "trekking"
+    ],
+    "biaya_per_hari": 2000000,
+    "durasi_min": 4,
+    "durasi_max": 6,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Lembah di pegunungan tengah Papua dengan budaya Suku Dani; Festival Lembah Baliem digelar tiap Agustus."
+  },
+  {
+    "id": "teluk_cenderawasih",
+    "nama": "Teluk Cenderawasih",
+    "kelas": [
+      "TamanLaut"
+    ],
+    "provinsi": "Papua Tengah",
+    "pulau": "Papua",
+    "aktivitas": [
+      "melihat_satwa",
+      "snorkeling",
+      "diving"
+    ],
+    "biaya_per_hari": 2500000,
+    "durasi_min": 3,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Taman nasional laut terluas di Indonesia, tempat berenang bersama hiu paus di Kwatisore."
+  },
+  {
+    "id": "biak_padaido",
+    "nama": "Biak & Kepulauan Padaido",
+    "kelas": [
+      "Pantai",
+      "TamanLaut"
+    ],
+    "provinsi": "Papua",
+    "pulau": "Papua",
+    "aktivitas": [
+      "snorkeling",
+      "diving",
+      "wisata_sejarah",
+      "island_hopping"
+    ],
+    "biaya_per_hari": 1200000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Pulau dengan peninggalan Perang Dunia II dan gugusan pulau karang Padaido."
+  },
+  {
+    "id": "danau_sentani",
+    "nama": "Danau Sentani",
+    "kelas": [
+      "Danau"
+    ],
+    "provinsi": "Papua",
+    "pulau": "Papua",
+    "aktivitas": [
+      "wisata_desa_adat",
+      "fotografi",
+      "pertunjukan_budaya"
+    ],
+    "biaya_per_hari": 800000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Danau berbukit di dekat Jayapura dengan kampung di atas air dan lukisan kulit kayu khas Sentani."
+  },
+  {
+    "id": "jayapura_base_g",
+    "nama": "Jayapura & Pantai Base G",
+    "kelas": [
+      "DestinasiKota",
+      "Pantai"
+    ],
+    "provinsi": "Papua",
+    "pulau": "Papua",
+    "aktivitas": [
+      "berenang",
+      "kuliner",
+      "sunset",
+      "fotografi"
+    ],
+    "biaya_per_hari": 700000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Ibu kota Papua dengan panorama Teluk Youtefa dan pantai bersejarah bekas pangkalan Sekutu."
+  },
+  {
+    "id": "tn_wasur",
+    "nama": "Taman Nasional Wasur",
+    "kelas": [
+      "TamanNasional"
+    ],
+    "provinsi": "Papua Selatan",
+    "pulau": "Papua",
+    "aktivitas": [
+      "melihat_satwa",
+      "fotografi"
+    ],
+    "biaya_per_hari": 900000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Savana dan rawa di Merauke dengan kanguru pohon, burung migran, dan rumah semut raksasa."
+  },
+  {
+    "id": "teluk_triton",
+    "nama": "Teluk Triton Kaimana",
+    "kelas": [
+      "TamanLaut"
+    ],
+    "provinsi": "Papua Barat",
+    "pulau": "Papua",
+    "aktivitas": [
+      "diving",
+      "snorkeling",
+      "sunset",
+      "fotografi"
+    ],
+    "biaya_per_hari": 2200000,
+    "durasi_min": 4,
+    "durasi_max": 6,
+    "bulan_terbaik": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Perairan dengan karang lunak berwarna-warni dan lukisan cadas kuno di tebing, terkenal dengan senja Kaimana."
+  },
+  {
+    "id": "pegunungan_arfak",
+    "nama": "Pegunungan Arfak",
+    "kelas": [
+      "DataranTinggi"
+    ],
+    "provinsi": "Papua Barat",
+    "pulau": "Papua",
+    "aktivitas": [
+      "melihat_satwa",
+      "trekking",
+      "fotografi"
+    ],
+    "biaya_per_hari": 1200000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Hutan pegunungan di Manokwari, tempat mengamati burung cenderawasih dan danau kembar Anggi."
+  },
+  {
+    "id": "banda_neira",
+    "nama": "Banda Neira",
+    "kelas": [
+      "KawasanSejarah",
+      "TamanLaut"
+    ],
+    "provinsi": "Maluku",
+    "pulau": "Maluku",
+    "aktivitas": [
+      "wisata_sejarah",
+      "snorkeling",
+      "diving",
+      "pendakian"
+    ],
+    "biaya_per_hari": 900000,
+    "durasi_min": 3,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      3,
+      4,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "sedang",
+    "akses": "sulit",
+    "deskripsi": "Pulau rempah bersejarah dengan benteng kolonial, rumah pengasingan tokoh bangsa, dan karang yang sangat sehat."
+  },
+  {
+    "id": "pantai_ora",
+    "nama": "Pantai Ora",
+    "kelas": [
+      "Pantai",
+      "TamanLaut"
+    ],
+    "provinsi": "Maluku",
+    "pulau": "Maluku",
+    "aktivitas": [
+      "snorkeling",
+      "berenang",
+      "trekking"
+    ],
+    "biaya_per_hari": 1300000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Teluk di Pulau Seram dengan resor di atas air dan tebing hijau Taman Nasional Manusela."
+  },
+  {
+    "id": "ambon",
+    "nama": "Kota Ambon",
+    "kelas": [
+      "DestinasiKota",
+      "KawasanSejarah"
+    ],
+    "provinsi": "Maluku",
+    "pulau": "Maluku",
+    "aktivitas": [
+      "kuliner",
+      "wisata_sejarah",
+      "snorkeling",
+      "berenang"
+    ],
+    "biaya_per_hari": 500000,
+    "durasi_min": 1,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Kota musik di teluk yang indah, dengan Benteng Amsterdam, Pantai Natsepa, dan kuliner papeda."
+  },
+  {
+    "id": "kepulauan_kei",
+    "nama": "Kepulauan Kei",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Maluku",
+    "pulau": "Maluku",
+    "aktivitas": [
+      "berenang",
+      "snorkeling",
+      "island_hopping",
+      "wisata_desa_adat"
+    ],
+    "biaya_per_hari": 900000,
+    "durasi_min": 3,
+    "durasi_max": 5,
+    "bulan_terbaik": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Pantai Ngurbloat dengan pasir yang sangat halus dan gosong pasir Ngurtafur yang muncul saat surut."
+  },
+  {
+    "id": "ternate",
+    "nama": "Ternate",
+    "kelas": [
+      "KawasanSejarah",
+      "Gunung"
+    ],
+    "provinsi": "Maluku Utara",
+    "pulau": "Maluku",
+    "aktivitas": [
+      "wisata_sejarah",
+      "pendakian",
+      "kuliner",
+      "snorkeling"
+    ],
+    "biaya_per_hari": 500000,
+    "durasi_min": 2,
+    "durasi_max": 3,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Pulau kesultanan di kaki Gunung Gamalama, dengan Danau Tolire dan benteng-benteng Portugis."
+  },
+  {
+    "id": "tidore",
+    "nama": "Tidore",
+    "kelas": [
+      "KawasanSejarah"
+    ],
+    "provinsi": "Maluku Utara",
+    "pulau": "Maluku",
+    "aktivitas": [
+      "wisata_sejarah",
+      "wisata_desa_adat",
+      "fotografi"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 1,
+    "durasi_max": 2,
+    "bulan_terbaik": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sedang",
+    "deskripsi": "Pulau kesultanan tetangga Ternate dengan Kedaton Tidore dan sejarah perdagangan cengkih."
+  },
+  {
+    "id": "morotai",
+    "nama": "Pulau Morotai",
+    "kelas": [
+      "Pantai",
+      "KawasanSejarah"
+    ],
+    "provinsi": "Maluku Utara",
+    "pulau": "Maluku",
+    "aktivitas": [
+      "diving",
+      "snorkeling",
+      "wisata_sejarah",
+      "island_hopping"
+    ],
+    "biaya_per_hari": 900000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Bekas pangkalan Sekutu pada Perang Dunia II dengan bangkai pesawat bawah laut dan pulau-pulau kecil."
+  },
+  {
+    "id": "jailolo",
+    "nama": "Jailolo",
+    "kelas": [
+      "Pantai",
+      "DesaAdat"
+    ],
+    "provinsi": "Maluku Utara",
+    "pulau": "Maluku",
+    "aktivitas": [
+      "snorkeling",
+      "diving",
+      "pertunjukan_budaya",
+      "wisata_desa_adat"
+    ],
+    "biaya_per_hari": 700000,
+    "durasi_min": 3,
+    "durasi_max": 4,
+    "bulan_terbaik": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "sulit",
+    "deskripsi": "Kota di Halmahera Barat dengan teluk yang kaya karang dan rumah adat Sasadu."
+  },
+  {
+    "id": "pantai_liang_pombo",
+    "nama": "Pantai Liang & Pulau Pombo",
+    "kelas": [
+      "Pantai"
+    ],
+    "provinsi": "Maluku",
+    "pulau": "Maluku",
+    "aktivitas": [
+      "snorkeling",
+      "berenang",
+      "island_hopping"
+    ],
+    "biaya_per_hari": 400000,
+    "durasi_min": 1,
+    "durasi_max": 1,
+    "bulan_terbaik": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cocok_untuk": [
+      "solo",
+      "pasangan",
+      "keluarga",
+      "teman"
+    ],
+    "tingkat_fisik": "ringan",
+    "akses": "mudah",
+    "deskripsi": "Pantai berpasir putih di Pulau Ambon dan pulau karang kecil Pombo yang dekat untuk snorkeling."
+  }
+]
